@@ -1,3 +1,4 @@
-Run: npm install, then npm start, then open http://localhost:3000 (refresh after edits). Ctrl+C stops it.
-Edit: change src/App.jsx or dist/style.css, then run: npm install && npm run build
-Upload: put the contents of dist/ on the web host.
+Run locally: npm install, npm run build, npm start, then open http://localhost:3000
+While editing: npm run dev
+Render Static Site: Build Command "npm install && npm run build", Publish Directory "dist"
+Render Web Service: Build Command "npm install && npm run build", Start Command "npm start"

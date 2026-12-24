@@ -3,13 +3,12 @@
   "private": true,
   "scripts": {
     "build": "esbuild src/App.jsx --bundle --minify --jsx=automatic --define:process.env.NODE_ENV='\"production\"' --outfile=dist/app.js",
-    "start": "esbuild src/App.jsx --bundle --minify --jsx=automatic --define:process.env.NODE_ENV='\"production\"' --outfile=dist/app.js --servedir=dist --serve=3000"
+    "start": "node server.js",
+    "dev": "esbuild src/App.jsx --bundle --minify --jsx=automatic --define:process.env.NODE_ENV='\"production\"' --outfile=dist/app.js --servedir=dist --serve=3000"
   },
   "dependencies": {
     "react": "18.3.1",
-    "react-dom": "18.3.1"
-  },
-  "devDependencies": {
+    "react-dom": "18.3.1",
     "esbuild": "0.24.0"
   }
 }
